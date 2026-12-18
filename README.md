@@ -98,8 +98,6 @@
 
 <br/><br/>
 
-🔗 [https://leetcode.com/u/nivrutti-chavan/](https://leetcode.com/u/nivrutti-chavan/)
-
 <br/><br/>
 
 <a href="https://leetcode.com/u/nivrutti-chavan/">
