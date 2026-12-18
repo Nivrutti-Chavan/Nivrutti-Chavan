@@ -99,5 +99,5 @@
 <br>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0d1117&height=120&section=footer" width="100%"/>
-
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?logo=leetcode&logoColor=white)](https://leetcode.com/u/Nivrutti-Chavan/)
 
