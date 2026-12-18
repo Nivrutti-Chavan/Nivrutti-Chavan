@@ -1,7 +1,9 @@
 <div align="center">
 
-<!-- Animated Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0077B6,100:00B4D8&height=220&section=header&text=Nivrutti%20Chavan&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Developer&descAlignY=60&descSize=18" width="100%"/>
+<!-- Title -->
+<a href="https://github.com/nivrutti-chavan">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=38&duration=2500&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&height=70&lines=Hi%2C+I'm+Nivrutti+Chavan+%F0%9F%91%8B" alt="Nivrutti Chavan"/>
+</a>
 
 <!-- Coding GIF -->
 <img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="420" alt="Coding animation"/>
@@ -9,7 +11,7 @@
 <br/>
 
 <!-- Typing Animation -->
-<a href="https://git.io/typing-svg">
+<a href="https://github.com/nivrutti-chavan">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=00B4D8&center=true&vCenter=true&width=650&lines=AI+%26+Data+Science+Student;Frontend+Developer;Machine+Learning+Enthusiast;Building+Projects+%26+Learning+Every+Day;Turning+Ideas+Into+Reality" alt="Typing SVG"/>
 </a>
 
@@ -107,16 +109,6 @@
 
 ---
 
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nivrutti-chavan&bg_color=0D1117&color=00B4D8&line=0077B6&point=FFFFFF&area=true&area_color=0077B6&hide_border=true" width="100%" alt="Contribution activity graph"/>
-
-</div>
-
----
-
 ## 🚀 Let's Build Something Together
 
 <div align="center">
@@ -143,7 +135,5 @@ Have an idea, a project or an opportunity? Let's talk!
 <br/>
 
 ⭐ Thanks for visiting my profile!
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0D1117&height=120&section=footer" width="100%"/>
 
 </div>
