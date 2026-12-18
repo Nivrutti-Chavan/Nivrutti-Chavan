@@ -1,96 +1,117 @@
 
+<!-- ================= HEADER ================= -->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,50:0e75b6,100:1a1a2e&height=220&section=header&text=Hi%20There,%20I'm%20Nivrutti%20Chavan%20👋&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=45" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:001F3F,50:0077B6,100:00B4D8&height=220&section=header&text=Nivrutti%20Chavan&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%"/>
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="420"/>
+<h2>Hey there! 👋 I'm Nivrutti Chavan</h2>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=AI+%26+Data+Science+Student;Frontend+Developer;Learning+Machine+Learning;Building+cool+things+with+Python+🐍" alt="Typing SVG"/>
-</a>
+<h3>🎓 AI & Data Science Student | 💻 Frontend Developer | 🤖 ML Enthusiast</h3>
 
-<br>
+<!-- ANIMATED DEVELOPER GIF -->
+<img src="./assets/developer.gif" width="75%" alt="Developer Animation"/>
 
-<img src="https://komarev.com/ghpvc/?username=nivrutti-chavan&label=Profile%20Views&color=58A6FF&style=flat"/>
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00B4D8&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;AI+%26+Machine+Learning+Enthusiast;Frontend+Developer;Turning+Ideas+Into+Reality+%F0%9F%9A%80" />
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=nivrutti-chavan&label=PROFILE+VIEWS&color=00B4D8&style=for-the-badge"/>
 
 </div>
 
 ---
+
+<!-- ================= ABOUT ME ================= -->
 
 ## 🚀 About Me
 
-- 🎓 AI & Data Science Student
-- 📍 Mumbai, India
-- 🔭 Currently working on Machine Learning projects
-- 🌱 Learning Statistics, Scikit-learn, PyTorch and Machine Learning
-- 💻 Interested in Python, Web Development and Artificial Intelligence
-- 🤝 Open to collaborating on AI and real-world projects
+- 🎓 AI & Data Science Student from India.
+- 🔭 Currently working on **Machine Learning Projects**.
+- 🌱 Learning **Statistics, Scikit-learn, PyTorch and Machine Learning**.
+- 💻 Interested in **Frontend Development and Artificial Intelligence**.
+- 🤝 Open to collaborating on **AI, ML and real-world projects**.
+- 💬 Ask me about **Python, JavaScript, React, Pandas and NumPy**.
 - 📫 Email: **chavannivrutti130@gmail.com**
-- ⚡ I learn best by building projects.
+- ⚡ Fun fact: **I learn best by building projects!**
 
 ---
 
-## 🛠️ Tech Stack
+<!-- ================= TECH STACK ================= -->
+
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-### Languages
+### 💻 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,js,c&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=python,c,js&theme=dark"/>
 
-### Frontend Development
+### 🌐 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark"/>
 
-### Data Science & Machine Learning
+### 🤖 Data Science & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow,jupyter&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow&theme=dark"/>
 
-### Database & Tools
+### 🗄️ Database & Backend
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,git,github,linux,vscode&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,nodejs,express&theme=dark"/>
+
+### ⚙️ Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
 
 </div>
 
 ---
+
+<!-- ================= GITHUB STATS ================= -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nivrutti-chavan&show_icons=true&theme=tokyonight&hide_border=true"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nivrutti-chavan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nivrutti-chavan&layout=compact&theme=tokyonight&hide_border=true"/>
 
-<br><br>
+<br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=nivrutti-chavan&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=nivrutti-chavan&theme=tokyonight&hide_border=true"/>
 
 </div>
 
 ---
 
-## 🧩 LeetCode Profile
+<!-- ================= LEETCODE ================= -->
+
+## 🧩 LeetCode Journey
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Nivrutti-Chavan/">
+<a href="https://leetcode.com/u/nivrutti-chavan/">
 
-<img src="https://leetcard.jacoblin.cool/Nivrutti-Chavan?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats"/>
+<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode Statistics"/>
 
 </a>
 
-<br>
+<br/><br/>
 
-<a href="https://leetcode.com/u/Nivrutti-Chavan/">
-<img src="https://img.shields.io/badge/Visit%20My-LeetCode%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="https://leetcode.com/u/nivrutti-chavan/">
+<img src="https://img.shields.io/badge/Visit_My_LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
 </div>
 
 ---
 
-## 📬 Connect With Me
+<!-- ================= CONNECT ================= -->
+
+## 🌐 Connect With Me
 
 <div align="center">
 
@@ -98,7 +119,15 @@
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://leetcode.com/u/Nivrutti-Chavan/">
+<a href="https://www.linkedin.com/in/nivrutti-chavan-a7a8463a1/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="https://www.kaggle.com/nivruttichavan">
+<img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+</a>
+
+<a href="https://leetcode.com/u/nivrutti-chavan/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 
@@ -106,22 +135,24 @@
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<br><br>
+<br/><br/>
 
 📍 Mumbai, India
 
-📧 chavannivrutti130@gmail.com
-
-💻 [LeetCode Profile](https://leetcode.com/u/Nivrutti-Chavan/)
-
-🐙 [GitHub Profile](https://github.com/nivrutti-chavan)
-
-<br>
-
-**Thanks for visiting my profile! Let's build something amazing together. 🚀**
+📧 **chavannivrutti130@gmail.com**
 
 </div>
 
-<br>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0d1117&height=120&section=footer" width="100%"/>
+<!-- ================= FOOTER ================= -->
+
+<div align="center">
+
+<h3>✨ Thanks for visiting my profile! ✨</h3>
+
+<h4>💡 Keep Learning | Keep Building | Keep Growing 🚀</h4>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0077B6,100:001F3F&height=120&section=footer" width="100%"/>
+
+</div>
