@@ -11,6 +11,14 @@
 
 <!-- ANIMATED DEVELOPER GIF -->
 <img src="./assets/developer.gif" width="75%" alt="Developer Animation"/>
+<!-- DEVELOPER BANNER -->
+<div align="center">
+
+<img src="YOUR_IMAGE_URL"
+     width="85%"
+     alt="Nivrutti Chavan Developer Banner"/>
+
+</div>
 
 <br/>
 
