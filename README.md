@@ -69,3 +69,75 @@
 <img src="https://skillicons.dev/icons?i=python,c,js&theme=dark" alt="Programming languages"/>
 
 ### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind&theme=dark" alt="Frontend"/>
+
+### Backend & Databases
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,postgres&theme=dark" alt="Backend and databases"/>
+
+### Data Science & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=numpy,pandas,sklearn,pytorch,tensorflow,jupyter&theme=dark" alt="Data science and ML"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" alt="Tools"/>
+
+</div>
+
+---
+
+## 🧠 Problem Solving
+
+<div align="center">
+
+<a href="https://leetcode.com/u/nivrutti-chavan/">
+<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=dark&font=Fira%20Code&border=1&radius=16" width="60%" alt="LeetCode Statistics"/>
+</a>
+
+<br/><br/>
+
+🔗 [https://leetcode.com/u/nivrutti-chavan/](https://leetcode.com/u/nivrutti-chavan/)
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/nivrutti-chavan/">
+<img src="https://img.shields.io/badge/-Solve%20With%20Me%20on%20LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
+<a href="https://www.kaggle.com/nivruttichavan">
+<img src="https://img.shields.io/badge/-Explore%20My%20Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</a>
+
+</div>
+
+---
+
+## 🚀 Let's Build Something Together
+
+<div align="center">
+
+I'm always excited to work on **AI, Machine Learning and Web projects**.<br/>
+Have an idea, a project or an opportunity? Let's talk!
+
+<br/>
+
+<a href="mailto:chavannivrutti130@gmail.com">
+<img src="https://img.shields.io/badge/-Email%20Me-00B4D8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+<a href="https://www.linkedin.com/in/nivrutti-chavan-a7a8463a1/">
+<img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://www.kaggle.com/nivruttichavan">
+<img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
+</a>
+
+<br/><br/>
+
+📧 chavannivrutti130@gmail.com
+
+<br/>
+
+⭐ Thanks for visiting my profile!
+
+</div>
