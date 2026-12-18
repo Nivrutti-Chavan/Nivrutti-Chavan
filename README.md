@@ -91,17 +91,27 @@
 <div align="center">
 
 <a href="https://leetcode.com/u/nivrutti-chavan/">
-<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=nord&font=Fira%20Code&ext=heatmap&border=1&radius=16" width="80%" alt="LeetCode Statistics"/>
+<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=dark&font=Fira%20Code&border=1&radius=16" width="60%" alt="LeetCode Statistics"/>
 </a>
 
 <br/><br/>
 
 <a href="https://leetcode.com/u/nivrutti-chavan/">
-<img src="https://img.shields.io/badge/Solve%20With%20Me%20on-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/-Solve%20With%20Me%20on%20LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
 </a>
 <a href="https://www.kaggle.com/nivruttichavan">
-<img src="https://img.shields.io/badge/Explore%20My-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+<img src="https://img.shields.io/badge/-Explore%20My%20Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
 </a>
+
+</div>
+
+---
+
+## 📈 Contribution Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nivrutti-chavan&bg_color=0D1117&color=00B4D8&line=0077B6&point=FFFFFF&area=true&area_color=0077B6&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
 </div>
 
@@ -111,19 +121,26 @@
 
 <div align="center">
 
-I'm always excited to work on **AI, Machine Learning and Web projects**.
-If you have an idea, a project or an opportunity, let's talk!
+I'm always excited to work on **AI, Machine Learning and Web projects**.<br/>
+Have an idea, a project or an opportunity? Let's talk!
 
 <br/>
 
 <a href="mailto:chavannivrutti130@gmail.com">
-<img src="https://img.shields.io/badge/Say%20Hello-chavannivrutti130%40gmail.com-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
+<img src="https://img.shields.io/badge/-Email%20Me-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/nivrutti-chavan-a7a8463a1/">
-<img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://www.kaggle.com/nivruttichavan">
+<img src="https://img.shields.io/badge/-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
 </a>
 
 <br/><br/>
+
+📧 chavannivrutti130@gmail.com
+
+<br/>
 
 ⭐ Thanks for visiting my profile!
 
