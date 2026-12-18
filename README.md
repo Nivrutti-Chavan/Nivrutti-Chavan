@@ -101,9 +101,3 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e75b6,100:0d1117&height=120&section=footer" width="100%"/>
 
 
-📍 Mumbai, India
-
-📧 [chavannivrutti130@gmail.com](mailto:chavannivrutti130@gmail.com)
-
-🔗 [LeetCode Profile](https://leetcode.com/u/Nivrutti-Chavan/)
-
