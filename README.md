@@ -1,4 +1,3 @@
- 
 <div align="center">
 
 <!-- Animated Header -->
@@ -87,67 +86,46 @@
 
 ---
 
-## 📊 GitHub Statistics
+## 🧠 Problem Solving
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nivrutti-chavan&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nivrutti-chavan&layout=compact&theme=tokyonight&hide_border=true"/>
+<a href="https://leetcode.com/u/nivrutti-chavan/">
+<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=nord&font=Fira%20Code&ext=heatmap&border=1&radius=16" width="80%" alt="LeetCode Statistics"/>
+</a>
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=nivrutti-chavan&theme=tokyonight&hide_border=true"/>
+<a href="https://leetcode.com/u/nivrutti-chavan/">
+<img src="https://img.shields.io/badge/Solve%20With%20Me%20on-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+<a href="https://www.kaggle.com/nivruttichavan">
+<img src="https://img.shields.io/badge/Explore%20My-Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 🧠 LeetCode Profile
+## 🚀 Let's Build Something Together
 
 <div align="center">
 
-<a href="https://leetcode.com/u/nivrutti-chavan/">
-<img src="https://leetcard.jacoblin.cool/nivrutti-chavan?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode Statistics"/>
-</a>
+I'm always excited to work on **AI, Machine Learning and Web projects**.
+If you have an idea, a project or an opportunity, let's talk!
 
 <br/>
 
-<a href="https://leetcode.com/u/nivrutti-chavan/">
-<img src="https://img.shields.io/badge/Visit%20My-LeetCode%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<a href="mailto:chavannivrutti130@gmail.com">
+<img src="https://img.shields.io/badge/Say%20Hello-chavannivrutti130%40gmail.com-00B4D8?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/nivrutti-chavan-a7a8463a1/">
+<img src="https://img.shields.io/badge/Connect%20on-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-</div>
+<br/><br/>
 
----
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nivrutti-chavan&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1" width="100%"/>
-
-</div>
-
----
-
-## 🐍 Contribution Animation
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 "Code. Learn. Build. Repeat."
-
-**Thanks for visiting my profile!**
-
-Feel free to connect and collaborate with me. 🚀
+⭐ Thanks for visiting my profile!
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,100:0D1117&height=120&section=footer" width="100%"/>
 
